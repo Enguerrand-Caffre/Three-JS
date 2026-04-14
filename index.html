@@ -33,8 +33,8 @@
         document.body.appendChild(renderer.domElement);
 
         // 4. Un objet (géométrie + matériau = mesh)
-        const geometry = new THREE.IcosahedronGeometry(1, 1);
-        const material = new THREE.MeshStandardMaterial({ color: '#6c63ff' });
+        const geometry = new THREE.CylinderGeometry(1, 1, 2);
+        const material = new THREE.MeshBasicMaterial({ color: '#6c63ff' });
         const cube = new THREE.Mesh(geometry, material);
         scene.add(cube);
 
